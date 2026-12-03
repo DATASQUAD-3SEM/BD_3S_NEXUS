@@ -2,7 +2,7 @@
 
 > Siga cada etapa **na ordem indicada**. Este manual foi escrito para computadores com **Windows 10 ou 11** recém-formatados e para quem **nunca instalou um sistema antes**. Não pule nenhuma etapa.
 
-> ℹ️ O NEXUS ainda está em desenvolvimento. Algumas telas são protótipos e podem mudar. Os passos de instalação abaixo valem para a versão atual do sistema.
+> ℹ️ Os passos de instalação abaixo valem para a versão **atual** do sistema.
 
 ---
 
