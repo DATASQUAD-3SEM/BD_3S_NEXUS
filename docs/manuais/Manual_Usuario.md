@@ -2,8 +2,6 @@
 
 ### Sistema de apoio ao fluxo de Guias, Espelhos e Faturas do FUSEX
 
-> ℹ️ O NEXUS ainda está em desenvolvimento. Algumas telas são protótipos e podem não ser idênticas ao modelo final. Se uma tela do seu sistema estiver um pouco diferente do que está descrito aqui, o funcionamento geral continua o mesmo.
-
 * * *
 
 ## Sumário

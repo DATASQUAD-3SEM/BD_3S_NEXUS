@@ -1,7 +1,7 @@
 # 📋 Especificação Técnica do Sistema FUSEX
 
-> ⚠️ **Aviso sobre os protótipos de tela**
-> As telas mostradas neste documento são **protótipos**, criados e validados com o cliente durante o planejamento das Sprints. Por isso, **podem não ser idênticas ao produto final**: textos, posição de botões, cores e pequenos detalhes de fluxo podem mudar na versão implementada.
+> ⚠️ **Aviso sobre os protótipos de tela:**
+> As telas mostradas neste documento são **protótipos**, criados e validados com o cliente durante o **planejamento** das Sprints. Por isso, **podem não ser idênticas ao produto final**: textos, posição de botões, cores e pequenos detalhes de fluxo podem mudar na versão implementada.
 > **A referência oficial são as Regras de Negócio (seção 4).** Quando um protótipo mostra algo diferente de uma regra, vale a regra. As diferenças conhecidas estão listadas no [Anexo A](#anexo-a--diferenças-conhecidas-entre-protótipos-e-regras).
 
 **Última revisão:** 22/11/2026 (Sprint 3). Revisão anterior: Sprint 2.
